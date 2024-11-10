@@ -1,24 +1,27 @@
 Welcome to the iSpy_Assignment_4 wiki!🤚🏼🍕
 
-1. Introduction
+ 1. Introduction
 
-LifeTech is a forward-thinking software company specializing in health and well-being solutions. Our mission is to bridge technology and biology to improve lives. LifeTech offers software products that leverage AI, machine learning, and big data analytics, empowering users to take control of their health. Our main products include:
-	•	LifeSync: A personal health dashboard that aggregates health data to provide actionable wellness plans.
-	•	MindEase: A mental health tool offering mood tracking, AI-driven therapy sessions, and community support.
-	•	EcoFootprint: An app that helps users reduce their environmental impact, linking personal and planetary health.
+iSpy is a privacy-first software company dedicated to safeguarding individuals and organizations from digital threats. Our mission is to empower users to protect their personal data and maintain digital autonomy. In an era where privacy concerns are on the rise, iSpy’s software suite prioritizes confidentiality, security, and user control.
 
-Through these products, LifeTech strives to create accessible, personalized solutions for better health and a sustainable future.
+Our core offerings include:
+	•	GhostNet: An encrypted VPN that anonymizes internet traffic to protect against tracking and data leaks.
+	•	iSecure Vault: A secure cloud storage solution with end-to-end encryption, ensuring only the user has access to their data.
+	•	TraceLess: A privacy-focused browser extension that blocks tracking technologies and provides real-time privacy scores.
+
+Through these tools, iSpy envisions a future where privacy is a standard, and users can confidently navigate the digital landscape.
 
 2. License
 
-LifeTech’s open-source project is licensed under the GNU General Public License (GPL) v3, a license that ensures transparency and encourages community collaboration by requiring derivative works to remain open-source.
+The iSpy project is licensed under the GNU General Public License (GPL) v3. This license encourages open-source collaboration and ensures that all derivatives remain accessible to the community.
 
 3. Reasoning
 
-The GPL v3 license was chosen because it aligns well with LifeTech’s mission of promoting collaborative health innovation. This license encourages transparency and ensures that any modifications or improvements to the software are shared openly with the community. While the GPL v3’s copyleft nature restricts proprietary integrations, this aligns with LifeTech’s focus on accessible and transparent health solutions. By selecting GPL v3, LifeTech demonstrates a commitment to ethical data use and collaborative health advancements.
+GPL v3 was chosen as the license for iSpy to emphasize our commitment to privacy, security, and collaboration. This copyleft license ensures that any derivative work remains open-source, fostering a community of contributors dedicated to strengthening digital privacy. While GPL v3 limits integration with proprietary software, this aligns with iSpy’s values, ensuring that all privacy innovations remain accessible and transparent.
+
+If iSpy aims to balance openness with commercial partnerships, Mozilla Public License (MPL) 2.0 is also a suitable option, as it allows more flexibility while protecting core contributions.
 
 4. Conclusion
 
-LifeTech is dedicated to advancing health technology through AI, machine learning, and analytics. By selecting the GPL v3 license, we ensure that our work remains open, ethical, and collaborative, aligning with our vision for accessible and transparent health solutions. Our commitment to ethical practices and community-driven development underscores our goal to improve lives and create a sustainable impact on personal and environmental well-being.
-
+iSpy is dedicated to providing robust, user-focused privacy tools that empower individuals and organizations. Our choice of GPL v3 highlights our commitment to transparency and community-driven development, ensuring that our software remains secure, open, and ethical. With this foundation, iSpy aims to create a safer digital environment where data privacy and user control are at the forefront.
 
